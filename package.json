@@ -1,0 +1,12 @@
+{
+  "name": "destiny-portfolio",
+  "version": "1.0.0",
+  "description": "Modern developer portfolio website for Destiny",
+  "scripts": {
+    "start": "npx serve . -p 3000",
+    "dev": "npx serve . -p 3000"
+  },
+  "keywords": ["portfolio", "developer", "tailwind", "html5", "javascript"],
+  "author": "Destiny",
+  "license": "MIT"
+}
